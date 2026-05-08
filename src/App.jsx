@@ -83,6 +83,7 @@ function App() {
           >
             RESUME
           </a>
+          <a href="#SKILLS" className="hover:text-white transition">SKILLS</a>
           <a href="#CONTACT" className="hover:text-white transition">CONTACT</a>
         </div>
 
@@ -129,7 +130,7 @@ function App() {
       </div>
 
       <p className="text-gray-400 mb-6 text-sm leading-relaxed">
-       HEllo I am Mayur Chavda a full stack developer with a passion for creating innovative web solutions. I am available for freelance work. Connect with me via and call in to my account.
+Hello! I'm Mayur Chavda, a Full Stack Developer passionate about building innovative and scalable web solutions. I am available for freelance opportunities.
       </p>
 
       <hr className="border-gray-700 mb-6" />
@@ -139,7 +140,6 @@ function App() {
         <a href="#EDUCATION" onClick={closeMenu} className="hover:text-white">EDUCATION</a>
         <a href="#CERTIFICATE" onClick={closeMenu} className="hover:text-white">CERTIFICATE</a>
         <a href="#PROJECT" onClick={closeMenu} className="hover:text-white">PROJECT</a>
-
         <a
           href={resume}
           target="_blank"
@@ -149,6 +149,8 @@ function App() {
         >
           RESUME
         </a>
+        <a href="#SKILLS" onClick={closeMenu} className="hover:text-white">SKILLS</a>
+
 
         <a href="#CONTACT" onClick={closeMenu} className="hover:text-white">CONTACT</a>
       </div>
@@ -242,6 +244,7 @@ function App() {
 
       <div className="max-w-6xl mx-auto space-y-9">
              <div className="text-center mb-16">
+         
          
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-200">
             My Education
@@ -360,6 +363,81 @@ Designed product listing pages and user-friendly interface.
   </div>
 </div>
       </div>
+
+      <section id="SKILLS" className="bg-[#1e2024] py-20 px-4 md:px-10">
+  <div className="max-w-6xl mx-auto">
+
+  <div className="text-center mb-23">
+
+   <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-200">
+             My Technical Skills
+          </h2>
+  </div>
+  
+
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <div className="bg-[#23272b] p-6 rounded-2xl shadow-lg hover:scale-105 transition duration-300">
+        <h3 className="text-xl font-semibold text-red-500 mb-4">
+          Frontend Development
+        </h3>
+        <ul className="space-y-2 text-gray-300">
+          <li> HTML</li>
+          <li> CSS</li>
+          <li> JavaScript</li>
+          <li> Bootstrap</li>
+          <li> Tailwind CSS</li>
+          <li> React.js (Responsive Design)</li>
+        </ul>
+      </div>
+
+      <div className="bg-[#23272b] p-6 rounded-2xl shadow-lg hover:scale-105 transition duration-300">
+        <h3 className="text-xl font-semibold text-red-500 mb-4">
+          Backend Development
+        </h3>
+        <ul className="space-y-2 text-gray-300">
+          <li> Node.js</li>
+          <li> Express.js</li>
+          <li> REST APIs</li>
+        </ul>
+      </div>
+
+      <div className="bg-[#23272b] p-6 rounded-2xl shadow-lg hover:scale-105 transition duration-300">
+        <h3 className="text-xl font-semibold text-red-500 mb-4">
+          Database
+        </h3>
+        <ul className="space-y-2 text-gray-300">
+          <li> MongoDB</li>
+          <li> MySQL</li>
+        </ul>
+      </div>
+
+      <div className="bg-[#23272b] p-6 rounded-2xl shadow-lg hover:scale-105 transition duration-300">
+        <h3 className="text-xl font-semibold text-red-500 mb-4">
+          Tools & Platforms
+        </h3>
+        <ul className="space-y-2 text-gray-300">
+          <li> Git</li>
+          <li> GitHub</li>
+          <li> Vercel</li>
+          <li> VS Code</li>
+        </ul>
+      </div>
+
+      <div className="bg-[#23272b] p-6 rounded-2xl shadow-lg hover:scale-105 transition duration-300">
+        <h3 className="text-xl font-semibold text-red-500 mb-4">
+          Other Skills
+        </h3>
+        <ul className="space-y-2 text-gray-300">
+          <li> WordPress (Basic)</li>
+          <li> Problem Solving</li>
+          <li> Team Collaboration</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
   
       <div id="CONTACT" className="bg-[#1e2024] min-h-screen py-13 px-4">
   
