@@ -37,7 +37,7 @@ const EducationCards = ({ image, year, school, percentage, std }) => {
       </div>
 
       <div>
-        <a href="" className="px-6 py-3 rounded-xl 
+        <a href="#CONTACT" className="px-6 py-3 rounded-xl 
                            bg-[#23272b] 
                            text-pink-500 
                            shadow-lg 

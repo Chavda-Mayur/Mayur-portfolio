@@ -2,7 +2,7 @@ import React, { useRef } from 'react'
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import profile from "./assets/pro.jpeg";
-import { FaLinkedinIn } from "react-icons/fa";
+import { FaLinkedinIn , FaGithub  } from "react-icons/fa";
 import emailjs from "@emailjs/browser";
 import profileImg from "./assets/full.png";
 import { IoPerson } from "react-icons/io5";
@@ -14,6 +14,10 @@ import resume from "./assets/chavdamayur.jpg"
 import project1 from "./assets/project-1.png"
 import project2 from "./assets/project-2.png"
 import project3 from "./assets/project-3.png"
+import "./App.css";
+import { motion } from "framer-motion";
+
+
 function App() {
 
     const [open, setOpen] = useState(false);
@@ -52,8 +56,15 @@ function App() {
     };
 
 
+   
+
   return (
  <>
+     <motion.div
+  initial={{ opacity: 0, y: 40 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.6 }}
+></motion.div>
 <div>
   <nav className="fixed w-full z-50 bg-[#1e2024]/95 backdrop-blur-md shadow-lg">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -88,9 +99,9 @@ function App() {
         </div>
 
         <div className="hidden lg:block">
-          <button className="text-red-500 font-bold border border-gray-700 px-4 py-2 rounded-xl hover:bg-red-500 hover:text-white transition">
+          <a href="#CONTACT" className="text-red-500 font-bold border border-gray-700 px-4 py-2 rounded-xl hover:bg-red-500 hover:text-white transition">
             HIRE ME
-          </button>
+          </a>
         </div>
 
         <button
@@ -156,9 +167,9 @@ Hello! I'm Mayur Chavda, a Full Stack Developer passionate about building innova
       </div>
 
       <div className="mt-8">
-        <button className="text-red-500 font-bold hover:text-white transition">
+        <a href="#CONTACT" onClick={closeMenu} className="text-red-500 font-bold hover:text-white transition">
           HIRE ME
-        </button>
+        </a>
       </div>
 
     </div>
@@ -513,6 +524,18 @@ Designed product listing pages and user-friendly interface.
                     <FaLinkedinIn />
                   </a>
   
+   <a
+                    href="https://github.com/Chavda-Mayur"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[30px] bg-[#1e2024] p-4 rounded-2xl 
+                               text-gray-300 hover:text-white 
+                               hover:bg-[#262d34] 
+                               hover:scale-105 
+                               transition duration-300 cursor-pointer shadow-lg"
+                  >
+                    <FaGithub />
+                  </a>
   
                 </div>
   
